@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqsa Mahak Saifi - Data Science Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors/font (UPDATED FOR SEA GREEN AND CREAM) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ds-primary': '#2E8B57', // Sea Green
+                        'ds-secondary': '#FFFDD0', // Soft Cream/Accent
+                        'ds-bg': '#FAF9F6', // Very Light Cream Background
+                        'ds-text': '#1F2937', // Dark Gray Text for readability
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional look */
+        .project-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            /* Shadow updated to use Sea Green tint */
+            box-shadow: 0 10px 15px rgba(46, 139, 87, 0.3); 
+        }
+    </style>
+</head>
+<body class="bg-ds-bg text-ds-text font-sans antialiased">
+
+    <!-- Header & Navigation (Updated with Blog Link) -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold text-ds-primary">Aqsa Mahak Saifi</a>
+            <div class="space-x-4">
+                <a href="#about" class="text-ds-text hover:text-ds-primary transition duration-150">About</a>
+                <a href="#projects" class="text-ds-text hover:text-ds-primary transition duration-150">Projects</a>
+                <!-- NEW: Blog Link in Navigation -->
+                <a href="https://datacraftai.blogspot.com/" target="_blank" class="text-ds-text hover:text-ds-primary transition duration-150">Blog</a>
+                <a href="#contact" class="text-ds-text hover:text-ds-primary transition duration-150">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section (First Impression) -->
+        <section id="hero" class="bg-ds-primary text-white py-20 md:py-32">
+            <div class="max-w-4xl mx-auto text-center px-4">
+                <h1 class="text-4xl sm:text-6xl font-extrabold mb-4">
+                    financial analyst | Solving Problems with Code & Insights
+                </h1>
+                <p class="text-xl sm:text-2xl font-light mb-8">
+                    Leveraging Machine Learning, Python, and SQL to drive measurable business outcomes.
+                </p>
+                <!-- Button now uses Cream background with Dark Text -->
+                <a href="#projects" class="bg-ds-secondary text-ds-text font-bold py-3 px-8 rounded-full shadow-lg hover:bg-white transition duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-ds-primary">About Me & Core Skills</h2>
+
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div class="md:w-1/3 w-full flex justify-center">
+                        <!-- Profile Image (UPDATED to use raw GitHub URL) -->
+                        <img 
+                            src="https://raw.githubusercontent.com/aqsamahak/images1/main/1760516299996.jpg" 
+                            alt="Aqsa Mahak Saifi Profile Picture" 
+                            class="rounded-full shadow-xl w-48 h-48 object-cover ring-4 ring-ds-secondary"
+                            onerror="this.onerror=null; this.src='https://placehold.co/200x200/2E8B57/FFFFFF?text=DS+Profile';"
+                        >
+                    </div>
+                    <div class="md:w-2/3 w-full space-y-6">
+                        <p class="text-lg text-gray-600">
+                            "I’m a detail-oriented and results-driven Financial Analyst with a strong foundation in financial modeling, budgeting, and data-driven decision-making. With a passion for turning complex financial data into actionable insights, I specialize in providing strategic recommendations that drive business performance. Known for my analytical mindset and clear communication, I aim to bridge the gap between data and decision-making. I thrive in fast-paced environments where precision, efficiency, and collaboration are key."
+                        </p>
+                        <p class="text-lg text-gray-600">
+                        
+                        </p>
+                        
+                        <h3 class="text-2xl font-semibold mt-6 text-ds-text">Technical Toolkit</h3>
+                        <div class="flex flex-wrap gap-4 text-sm font-medium">
+                            <!-- Skill pills now use Sea Green primary color -->
+                            <span class="bg-ds-primary text-white px-3 py-1 rounded-full shadow-md">Python (Pandas, Scikit-learn, TensorFlow)</span>
+                            <span class="bg-ds-primary text-white px-3 py-1 rounded-full shadow-md">SQL</span>
+                            <span class="bg-ds-primary text-white px-3 py-1 rounded-full shadow-md">Data Visualization (Matplotlib, Seaborn, Tableau)</span>
+                            <span class="bg-ds-primary text-white px-3 py-1 rounded-full shadow-md">Cloud (AWS/Azure/GCP Basics)</span>
+                            <span class="bg-ds-primary text-white px-3 py-1 rounded-full shadow-md">Git/GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Projects Section (Most Important) -->
+        <section id="projects" class="py-16 md:py-24 bg-ds-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-ds-primary">Featured Projects & Case Studies</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Project 1: Machine Learning (Sea Green Border) - GitHub username: aqsamahak -->
+                    <div class="project-card bg-white p-6 rounded-lg shadow-xl border-t-4 border-ds-primary">
+                        <span class="text-3xl mb-4 block">🤖</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-ds-text">Customer Churn Prediction Model</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Developed a Random Forest classifier to predict customer churn with 92% accuracy, resulting in a targeted retention campaign.
+                        </p>
+                        <div class="mb-4 text-xs font-medium space-x-2">
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Python</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">scikit-learn</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Feature Engineering</span>
+                        </div>
+                        <a href="https://github.com/aqsamahak/Project-1-Repo" target="_blank" class="text-ds-primary font-medium hover:underline flex items-center">
+                            View GitHub Repo
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0l-7 7m7-7v6"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Project 2: Data Visualization/Analysis (Cream Border) -->
+                    <div class="project-card bg-white p-6 rounded-lg shadow-xl border-t-4 border-ds-secondary">
+                        <span class="text-3xl mb-4 block">📊</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-ds-text">E-commerce Sales Dashboard</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Conducted exploratory data analysis (EDA) on a 1M row dataset, creating interactive dashboards in Tableau (or Power BI).
+                        </p>
+                        <div class="mb-4 text-xs font-medium space-x-2">
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">SQL</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Pandas</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Tableau</span>
+                        </div>
+                        <a href="https://public.tableau.com/profile/YourProfile/DashboardName" target="_blank" class="text-ds-primary font-medium hover:underline flex items-center">
+                            View Live Dashboard
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0l-7 7m7-7v6"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Project 3: Data Engineering/NLP (Sea Green Border) - GitHub username: aqsamahak -->
+                    <div class="project-card bg-white p-6 rounded-lg shadow-xl border-t-4 border-ds-primary">
+                        <span class="text-3xl mb-4 block">📝</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-ds-text">Automated Sentiment Analysis Tool</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Scraped social media data and built an NLP pipeline using BERT for real-time sentiment scoring and trend identification.
+                        </p>
+                        <div class="mb-4 text-xs font-medium space-x-2">
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">NLP/BERT</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Data Scraping</span>
+                            <span class="bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full">Pytorch/TensorFlow</span>
+                        </div>
+                        <a href="https://github.com/aqsamahak/Project-3-Repo" target="_blank" class="text-ds-primary font-medium hover:underline flex items-center">
+                            View GitHub Repo
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0l-7 7m7-7v6"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+                <div class="text-center mt-12">
+                    <p class="text-xl font-medium text-ds-text">
+                        Find all my source code on my dedicated <a href="https://github.com/aqsamahak/Aqsa-mahak" target="_blank" class="text-ds-primary hover:underline font-bold">GitHub Profile (@aqsamahak)</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- NEW: Blog Call-to-Action -->
+        <section id="blog-cta" class="py-16 md:py-20 bg-white border-t border-b border-gray-200">
+            <div class="max-w-4xl mx-auto text-center px-4">
+                <h2 class="text-3xl font-bold text-ds-primary mb-4">Deep Dive into Data Science</h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    Check out my latest articles on Machine Learning, Python programming, and data engineering best practices.
+                </p>
+                <a href="https://datacraftai.blogspot.com/" target="_blank" class="bg-ds-primary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-[#1C5E3A] transition duration-300 transform hover:scale-105">
+                    Visit DataCraftAI Blog
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. Contact & Footer -->
+        <section id="contact" class="bg-ds-primary py-16 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold mb-6">Let's Connect</h2>
+                <p class="text-xl mb-8 font-light">
+                    I am actively seeking Data Scientist roles and am eager to discuss how my skills can benefit your team.
+                </p>
+
+                <div class="space-y-4 md:space-y-0 md:space-x-8 text-lg flex flex-col md:flex-row justify-center">
+                    <!-- Contact buttons maintain contrast -->
+                    <a href="mailto:aqsamahaksaifi@gmail.com" class="bg-white text-ds-primary font-semibold py-2 px-6 rounded-full hover:bg-gray-100 transition duration-300 shadow-md">
+                        Email: aqsamahaksaifi@gmail.com
+                    </a>
+                    <a href="tel:6397802265" class="bg-white text-ds-primary font-semibold py-2 px-6 rounded-full hover:bg-gray-100 transition duration-300 shadow-md">
+                        Phone: 6397802265
+                    </a>
+                    <!-- LinkedIn Link Text Updated to full name -->
+                    <a href="https://linkedin.com/in/YourLinkedInProfile" target="_blank" class="bg-white text-ds-primary font-semibold py-2 px-6 rounded-full hover:bg-gray-100 transition duration-300 shadow-md">
+                        LinkedIn Profile (Aqsa Mahak Saifi)
+                    </a>
+                    <!-- NEW: Blog Link in Contact Section -->
+                    <a href="https://datacraftai.blogspot.com/" target="_blank" class="bg-white text-ds-primary font-semibold py-2 px-6 rounded-full hover:bg-gray-100 transition duration-300 shadow-md">
+                        Read My Blog
+                    </a>
+                </div>
+
+                <!-- Footer divider color updated to match the new darker primary theme and full name added -->
+                <div class="mt-12 pt-6 border-t border-[#1C5E3A] text-sm opacity-80">
+                    &copy; 2025 Aqsa Mahak Saifi. Built with HTML and Tailwind CSS for GitHub Pages.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
